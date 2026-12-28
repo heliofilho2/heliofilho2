@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 172" width="168" height="172" role="img" aria-label="Tangram"><title>Tangram</title><defs><clipPath id="k"><rect x="26" y="12" width="116" height="116" rx="28"/></clipPath></defs><style>@font-face{font-family:G;font-weight:500;src:url(data:font/woff2;base64,d09GMgABAAAAAARYABAAAAAACAQAAAP9AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbgTocKgZgP1NUQVREAFQRCAqEPINrATYCJAMcCxAABCAFg2wHIAwHG40GKJ4FOZlrOqIoriJeZ67JysD/iee/xl7PfbuBAqHOVChUTVRJIkiyX0dXsmPfqdCtkakEkun+/3X690WnnakxSTWVJyknKahIr9SOqw+AO6/a/wCwhZNbG/vvT9W8rIHLcx8jEqCYr+4l0iu1tgb1KlQtaKKxYgGrW0u0gGybN9KUkFiy7vt9ZuY9/wcFqwElYloEK81JxTudVVABHtf7sQ48bmO5FjwetHYZwAMPxrwg9+XYABYIoiuzYlY5iYcFTfimGH/CuJHxyz/flfHfGMth7HHMnVYynhiipYhsg4EcHXoj2nDi60fROAmbyIxbBoX3isgvU9QipwbAvFifSxCTNGwVX+ziWVkBnIHzcPv5/yn9OBIAgdpcl7AfIWJWYTMODuM8Uaq6EHD3YasOBUK69RBkd36hiUoQQEChYTOuYDOe48Bqs0p3XislAzyAcP3VxkdrrbDYgvIiPYN1lz4D1mIWn4E/gA6IUiIyG7hauCZkux3JJ5AtrOyVU4/Q+OPq6vF7xNQNr6rHj8nph2CykCTh6QZi6to+5PzszoOq6cePEao4cAImJ1unHj3yqV55k5x+jNCOB0QroPHjtnBEcsYePKi71qrXP7rl9wAmD0k+Wemy+vytYiUhmh9CreSOP2qVG3s69sDWL6y/r8vuO1W8bfRxzpKw7LyyB+rb9Wft1PSy4TVZ3pafmVlWUGV3SJS6Qhy7YrtOYFPcU9+sM2HVbcdbto7n00utRFM4dAPOLPHxLo+S+QewIaLl3v8UPqIPsP91WnNASsZOvWCNgpFmJYoL6fLIOJmSFXcWFDKdCpYVV8WGVii+SSV1uoh8l9S8WihqwjNfQtisusKinDrI39zKmdw/fZMVBmVUFhBS+7ldMmEoUxRB17JVmuTM6MxYof3ucEbOZITlJYiQ5/Ew5ukW3NlLk77ZPiHJRXF0naRKkxCZdjeAyczNTtDs2cwEkS1lxbHNsXTtxlAJAAT58vU373V8s23yP4vG/QJLWxXlACz9sts8zwxqhajtA6YVCP88u+JK4paHl3zBtz5TNUAXw6rihVQzhLRuyK9iyM8UzEOYcZ7AAp7AiUahqyxCk24JvAAAipVeoLLWG9TMOYS6nT5hU1IApkkPAwKrEwdeVDoEUgW7CEKkBmSMTPphakoqXSgxosSIQ6mgIkfJJqfWmYJKYEYacu2wxuoWQSpGWCcKbVXrYkI+EpEiKanpNu/WJkI7I71IPeSwdnK66vnUwilo1aBLsPstlpFT6qbTCosWgRElSpIqZWQKJJ3MCa/dezMKqgAn1M5TlP2wllDtfdmTKyTXQa2bXq4urXTU2pUx0mtlwAXGio7h1k9ofufNAgA=) format('woff2')}text{font-family:G,system-ui,sans-serif;font-weight:500}</style><rect x="27" y="13" width="114" height="114" rx="27" fill="none"/><rect x="26" y="12" width="116" height="116" rx="28" fill="#F4EFE6"/><svg x="50" y="36" width="68" height="68" xmlns="http://www.w3.org/2000/svg" viewBox="-0.2 -0.2 4.4 4.4">
+  <rect x="-0.2" y="-0.2" width="4.4" height="4.4" fill="#f3efe6"/>
+  <g stroke="#f3efe6" stroke-width="0.1" stroke-linejoin="round">
+    <polygon points="0,0 4,0 2,2" fill="#15181c"/>
+    <polygon points="0,0 2,2 0,4" fill="#2f8fcb"/>
+    <polygon points="4,0 4,2 3,1" fill="#15181c"/>
+    <polygon points="2,2 3,1 4,2 3,3" fill="#e8692e"/>
+    <polygon points="2,2 3,3 1,3" fill="#23a3a8"/>
+    <polygon points="0,4 1,3 3,3 2,4" fill="#e8692e"/>
+    <polygon points="4,2 4,4 2,4" fill="#3e9a57"/>
+  </g>
+</svg>
+<text x="84" y="159" font-size="19" text-anchor="middle" fill="#C9D1D9">Tangram</text></svg>

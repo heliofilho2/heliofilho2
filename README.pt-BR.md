@@ -1,21 +1,13 @@
-<p align="right"><sub><a href="README.md">English</a></sub></p>
+<a href="https://heliofilho.dev"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/banner.svg" alt="helio filho" width="100%"></a>
 
-<a href="https://heliofilho.dev"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/banner.svg" alt="Helio Filho" width="100%"></a>
+<p align="center">Dev .NET e SAP Business One em Itajubá, MG.<br>Depois do expediente, eu faço isto aqui.</p>
 
-Dev .NET e SAP Business One em Itajubá, MG. Depois do expediente, faço isto aqui. Aberto a projetos remotos.
-
-[LinkedIn](https://www.linkedin.com/in/heliofilhoo/) · [Instagram](https://www.instagram.com/heliofilhou/) · [TikTok](https://www.tiktok.com/@heliofilhou) · [Newsletter](https://heliofilhou.substack.com)
-
-<p>
-<a href="https://www.planilio.com.br"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/planilio.svg" alt="Planilio: quanto posso gastar hoje?" width="49%"></a>
-<a href="https://www.tangramtecnologia.com.br"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/pacoto.svg" alt="Pacotô: avisa o morador no WhatsApp quando chega encomenda" width="49%"></a>
-<a href="https://www.tangramtecnologia.com.br"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/tangram.svg" alt="Tangram Tecnologia: meu estúdio de software" width="98.6%"></a>
-<a href="https://heliofilho.dev"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/heliofilho-dev.svg" alt="heliofilho.dev: meu site" width="49%"></a>
-<a href="https://www.freelou.com.br"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/freelou.svg" alt="Freelou: escala e diárias para bares e eventos" width="49%"></a>
+<p align="center">
+<a href="https://www.planilio.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/planilio-dark.svg"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/planilio-light.svg" alt="Planilio" width="18%"></picture></a>
+<a href="https://www.tangramtecnologia.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/pacoto-dark.svg"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/pacoto-light.svg" alt="Pacotô" width="18%"></picture></a>
+<a href="https://www.tangramtecnologia.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/tangram-dark.svg"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/tangram-light.svg" alt="Tangram" width="18%"></picture></a>
+<a href="https://heliofilho.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/site-dark.svg"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/site-light.svg" alt="heliofilho.dev" width="18%"></picture></a>
+<a href="https://www.freelou.com.br"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/freelou-dark.svg"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/freelou-light.svg" alt="Freelou" width="18%"></picture></a>
 </p>
 
-### Código aberto em C#
-
-- [sap-b1-automations](https://github.com/heliofilho2/sap-b1-automations): três rotinas que cuidam do SAP Business One, com um SAP falso para testar
-- [pix-copia-cola-dotnet](https://github.com/heliofilho2/pix-copia-cola-dotnet): cria e lê códigos Pix
-- [nfe-reader-dotnet](https://github.com/heliofilho2/nfe-reader-dotnet): acha problemas em notas fiscais antes de chegarem ao ERP
+<p align="center"><a href="https://www.linkedin.com/in/heliofilhoo/">LinkedIn</a> · <a href="https://www.instagram.com/heliofilhou/">Instagram</a> · <a href="https://heliofilhou.substack.com">Newsletter</a> · <a href="README.md">English</a></p>
