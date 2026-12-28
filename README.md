@@ -1,162 +1,21 @@
-# 🚵🏻‍♂️ Helio Filho
+<p align="right"><sub><a href="README.pt-BR.md">Português</a></sub></p>
 
-**`Desenvolvedor .NET`**
+<a href="https://heliofilho.dev"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/banner.svg" alt="Helio Filho" width="100%"></a>
 
-I’m a SAP Business One Developer specialized in .NET/C# integrations, database optimization (HANA & SQL Server), and ERP automation.
+.NET and SAP Business One developer in Itajubá, Brazil. After hours, I make these. Open to remote projects.
 
-<p align="left">
-    <a href="https://www.youtube.com/@heliofilhou?sub_confirmation=1">
-        <img 
-            alt="youtube subscribers" 
-            title="Subscribe" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/subscribers/UCF_jb-k13y4vUAKeZZNII4A?color=%23E05D44&label=Inscreva-se&logo=video&logoColor=white&style=for-the-badge&labelColor=CE4630"
-        />
-    </a>
-    <a href="https://www.youtube.com/@heliofilhou">
-        <img 
-            alt="youtube views" 
-            title="Views" 
-            src="https://custom-icon-badges.demolab.com/youtube/channel/views/UCF_jb-k13y4vUAKeZZNII4A?color=%23E1AD0E&logo=eye&logoColor=white&style=for-the-badge&labelColor=C79600"
-        />
-    </a> 
-    <a href="https://github.com/heliofilho2?tab=repositories&sort=stargazers">
-        <img 
-            alt="Stars" 
-            title="Stars" 
-            src="https://custom-icon-badges.demolab.com/github/stars/heliofilho2?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/heliofilho2?tab=followers">
-        <img 
-            alt="Followers" 
-            title="Follow" 
-            src="https://custom-icon-badges.demolab.com/github/followers/heliofilho2?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
+[LinkedIn](https://www.linkedin.com/in/heliofilhoo/) · [Instagram](https://www.instagram.com/heliofilhou/) · [TikTok](https://www.tiktok.com/@heliofilhou) · [Newsletter](https://heliofilhou.substack.com)
+
+<p>
+<a href="https://www.planilio.com.br"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/planilio.svg" alt="Planilio: how much can I spend today?" width="49%"></a>
+<a href="https://www.tangramtecnologia.com.br"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/pacoto.svg" alt="Pacotô: tells residents on WhatsApp when a package arrives" width="49%"></a>
+<a href="https://www.tangramtecnologia.com.br"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/tangram.svg" alt="Tangram Tecnologia: my software studio" width="98.6%"></a>
+<a href="https://heliofilho.dev"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/heliofilho-dev.svg" alt="heliofilho.dev: my site" width="49%"></a>
+<a href="https://www.freelou.com.br"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/freelou.svg" alt="Freelou: shifts and daily pay for bars and events" width="49%"></a>
 </p>
 
----
+### Open source in C#
 
-### 🧰 Languages and Tools
-<img 
-    align="left" 
-    alt="C#"
-    title="C#" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg"      
-/>
-<img 
-    align="left" 
-    alt="DotNet"
-    title="DotNet" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg"      
-/>
-<img 
-    align="left" 
-    alt="Docker"
-    title="Docker" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg"      
-/>
-
-<img 
-    align="left" 
-    alt="SQL"
-    title="PostGreSQL" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"      
-/>
-          
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Next.js" 
-    title="Next.js"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Bootstrap"
-    title="Bootstrap" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Tailwind" 
-    title="Tailwind"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="PHP" 
-    title="PHP"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
+- [sap-b1-automations](https://github.com/heliofilho2/sap-b1-automations): three jobs that keep SAP Business One healthy, with a fake SAP to try them
+- [pix-copia-cola-dotnet](https://github.com/heliofilho2/pix-copia-cola-dotnet): creates and reads Pix payment codes
+- [nfe-reader-dotnet](https://github.com/heliofilho2/nfe-reader-dotnet): finds problems in Brazilian invoices before they reach the ERP
