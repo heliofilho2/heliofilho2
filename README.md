@@ -1,4 +1,4 @@
-<a href="https://heliofilho.dev"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/banner.svg" alt="Helio Filho" width="100%"></a>
+<a href="https://heliofilho.dev"><img src="https://raw.githubusercontent.com/heliofilho2/heliofilho2/main/assets/banner-rosto.svg" alt="Helio Filho" width="100%"></a>
 
 <p align="center">.NET and SAP Business One developer in Itajubá, Brazil.<br>After hours, I make these.</p>
 
